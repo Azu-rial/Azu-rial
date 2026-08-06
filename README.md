@@ -2,15 +2,12 @@
 👋 Front-end Developer | 🤖 Discord Bot Developer  
 🌱 Building practical apps, websites, and automation tools  
 📚 Exploring software engineering & UI/UX  
-📫 Reach me: omarazurial@gmail.com  
+📫 Reach me on discord: .iseraphine   
 
 ---
 
 ## 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/exotiic.py) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/omar-hamli-11b395347/) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/BlackitoDzb) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omarazurial@gmail.com)
+
 
 ---
 
