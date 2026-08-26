@@ -35,7 +35,8 @@
 👋 Front-end Developer | 🤖 Discord Bot Developer
 🌱 Building practical apps, websites, and automation tools
 📚 Exploring software engineering & UI/UX
-📫 Reach me on discord: **.iseraphine**
+📫 Reach me on discord: **iseraphine.**
+🎓 Certified Skid
 
 </td>
 <td width="50%" valign="top">
@@ -46,14 +47,14 @@ azurial@github ~
 OS: .................. Windows / Linux
 Uptime: ............... 18 years
 Host: .................. Azu-rial · All/in
-Kernel: ................ Front-end Dev · Discord Bot Dev
+Kernel: ................ Front-end Dev · Discord Bots Dev · 
 IDE: ................... VS Code
 
 Languages: ............. Lua, Java, Python, HTML, CSS
-Tools: .................. Figma
+Tools: .................. Figma, tcpdump, Nmap, Burp Suite, Hydra,
 
 ── Contact ──────────────────
-Discord: ............... .iseraphine
+Discord: ............... iseraphine.
 ```
 
 </td>
