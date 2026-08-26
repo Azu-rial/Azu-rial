@@ -47,11 +47,11 @@ azurial@github ~
 OS: .................. Windows / Linux
 Uptime: ............... 18 years
 Host: .................. Azu-rial · All/in
-Kernel: ................ Front-end Dev · Discord Bots Dev · 
+Kernel: ................ Front-end Dev · Discord Bots Dev · CyberSecurity
 IDE: ................... VS Code
 
 Languages: ............. Lua, Java, Python, HTML, CSS
-Tools: .................. Figma, tcpdump, Nmap, Burp Suite, Hydra,
+Tools: .................. Figma, tcpdump, Nmap, Burp Suite, Hydra, OWASP ZAP
 
 ── Contact ──────────────────
 Discord: ............... iseraphine.
