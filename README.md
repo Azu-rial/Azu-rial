@@ -36,7 +36,7 @@
 🌱 Building practical apps, websites, and automation tools
 📚 Exploring software engineering & UI/UX
 📫 Reach me on discord: **iseraphine.**
-🎓 Certified Skid
+🎓 Aspiring Learner
 
 </td>
 <td width="50%" valign="top">
