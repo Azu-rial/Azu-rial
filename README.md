@@ -32,13 +32,13 @@
 
 ## Hi, I'm Azurial
 
-💻 Full-Stack Software Developer | Founder of AzuProjects
+ Full-Stack Software Developer | Founder of AzuProjects
 
-🚀 Building web applications, software products & automation tools
+ Building web applications, software products & automation tools
 
-🧠 Interested in product development, software engineering & UI/UX
+ Interested in product development, software engineering & UI/UX
 
-♟️ AzuChess | Startup in development
+ AzuChess | Startup in development
 
 💡 Imagine. Describe. We Build. We Ship.
 
@@ -160,4 +160,4 @@ LinkedIn: ............. /Omarazurial
 
 ## ☕ Support My Work
 
-If you enjoy what I build and want to support my projects, consider [buying me a coffee](https://k
+If you enjoy what I build and want to support my projects, consider  [buying me a coffee](https://ko-fi.com/azurialzu).
