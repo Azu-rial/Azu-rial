@@ -138,9 +138,9 @@ LinkedIn: ............. /Omarazurial
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Azu-rial&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Azu-rial&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azu-rial&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azu-rial&layout=compact&theme=radical&hide_border=true" />
 
 </div>
 
