@@ -30,13 +30,17 @@
 <tr>
 <td width="50%" valign="top">
 
-## 💫 Hi, I'm Azurial
+## Hi, I'm Azurial
 
-👋 Front-end Developer | 🤖 Discord Bot Developer
-🌱 Building practical apps, websites, and automation tools
-📚 Exploring software engineering & UI/UX
-📫 Reach me on discord: **iseraphine.**
-🎓 Aspiring Learner
+ Full-Stack Software Developer | Founder of AzuProjects
+
+ Building web applications, software products & automation tools
+
+ Interested in product development, software engineering & UI/UX
+
+ AzuChess | Startup in development
+
+💡 Imagine. Describe. We Build. We Ship.
 
 </td>
 <td width="50%" valign="top">
